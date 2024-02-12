@@ -1,6 +1,6 @@
 <?php
 
-namespace Thiktak\FilamentSimpleListEntry;
+namespace Ronylicha\FilamentSimpleListEntry;
 
 use Filament\Support\Assets\AlpineComponent;
 use Filament\Support\Assets\Asset;
@@ -18,9 +18,9 @@ use VendorName\Skeleton\Testing\TestsSkeleton;
 
 class FilamentSimpleListEntryServiceProvider extends PackageServiceProvider
 {
-    public static string $name = 'thiktak-filament-simple-list-entry';
+    public static string $name = 'ronylicha-filament-simple-list-entry';
 
-    public static string $viewNamespace = 'thiktak-filament-simple-list-entry';
+    public static string $viewNamespace = 'ronylicha-filament-simple-list-entry';
 
     public function configurePackage(Package $package): void
     {
@@ -36,7 +36,7 @@ class FilamentSimpleListEntryServiceProvider extends PackageServiceProvider
                     ->publishConfigFile()
                     ->publishMigrations()
                     ->askToRunMigrations()
-                    ->askToStarRepoOnGitHub('Thiktak/filament-simple-list-entry');
+                    ->askToStarRepoOnGitHub('Ronylicha/filament-simple-list-entry');
             });*/
 
         $configFileName = $package->shortName();
@@ -93,7 +93,7 @@ class FilamentSimpleListEntryServiceProvider extends PackageServiceProvider
 
     protected function getAssetPackageName(): ?string
     {
-        return 'thiktak/filament-simple-list-entry';
+        return 'ronylicha/filament-simple-list-entry';
     }
 
     /**

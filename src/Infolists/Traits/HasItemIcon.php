@@ -1,6 +1,6 @@
 <?php
 
-namespace Thiktak\FilamentSimpleListEntry\Infolists\Traits;
+namespace Ronylicha\FilamentSimpleListEntry\Infolists\Traits;
 
 use Closure;
 

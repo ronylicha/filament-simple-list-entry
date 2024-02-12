@@ -1,6 +1,6 @@
 <?php
 
-namespace Thiktak\FilamentSimpleListEntry;
+namespace Ronylicha\FilamentSimpleListEntry;
 
 use Filament\Contracts\Plugin;
 use Filament\Panel;
@@ -9,7 +9,7 @@ class FilamentSimpleListEntryPlugin implements Plugin
 {
     public function getId(): string
     {
-        return 'thiktak/filament-Simple-List-Entry';
+        return 'ronylicha/filament-Simple-List-Entry';
     }
 
     public function register(Panel $panel): void

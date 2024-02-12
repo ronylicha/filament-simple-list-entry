@@ -1,9 +1,9 @@
 <?php
 
-namespace Thiktak\FilamentSimpleListEntry\Infolists\Traits;
+namespace Ronylicha\FilamentSimpleListEntry\Infolists\Traits;
 
 use Closure;
-use Thiktak\FilamentSimpleListEntry\Infolists\Enums\SimpleListListStyle;
+use Ronylicha\FilamentSimpleListEntry\Infolists\Enums\SimpleListListStyle;
 
 trait HasListStyle
 {

@@ -1,6 +1,6 @@
 <?php
 
-namespace Thiktak\FilamentSimpleListEntry\Testing;
+namespace Ronylicha\FilamentSimpleListEntry\Testing;
 
 use Livewire\Features\SupportTesting\Testable;
 

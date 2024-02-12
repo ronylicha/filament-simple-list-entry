@@ -1,12 +1,12 @@
 <?php
 
-namespace Thiktak\FilamentSimpleListEntry\Infolists\Components;
+namespace Ronylicha\FilamentSimpleListEntry\Infolists\Components;
 
 use Closure;
-use Filament\Actions\Concerns\HasBadge;
+use Filament\Support\Concerns\HasBadge;
 use Filament\Infolists\Components\Entry;
 use Filament\Support\Concerns\HasExtraAttributes;
-use Thiktak\FilamentSimpleListEntry\Infolists\Traits;
+use Ronylicha\FilamentSimpleListEntry\Infolists\Traits;
 
 class SimpleListEntry extends Entry
 {
@@ -21,7 +21,7 @@ class SimpleListEntry extends Entry
     use Traits\HasItemUrl;
     use Traits\HasListStyle;
 
-    protected string $view = 'thiktak-filament-simple-list-entry::infolists.components.simple-list-entry';
+    protected string $view = 'ronylicha-filament-simple-list-entry::infolists.components.simple-list-entry';
 
     public Closure | string | null $separator = ', ';
 }

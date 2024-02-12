@@ -1,6 +1,6 @@
 <?php
 
-namespace Thiktak\FilamentSimpleListEntry\Infolists\Enums;
+namespace Ronylicha\FilamentSimpleListEntry\Infolists\Enums;
 
 enum SimpleListListStyle: string
 {
